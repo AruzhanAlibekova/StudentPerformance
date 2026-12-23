@@ -5,7 +5,7 @@ class Student:
         self.grades = grades
 
     def average(self):
-        return sum(self.grades) / len(self.grades)
+                return round(sum(self.grades) / len(self.grades), 1)
 
     def rating(self):
         avg = self.average()

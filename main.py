@@ -7,6 +7,17 @@ class Student:
     def average(self):
         return sum(self.grades) / len(self.grades)
 
+    def rating(self):
+        avg = self.average()
+        if avg >= 90:
+            return "Өте жақсы"
+        elif avg >= 70:
+            return "Жақсы"
+        elif avg >= 50:
+            return "Қанағаттанарлық"
+        else:
+            return "Қанағаттанарлықсыз"
+
 students = [Student("Аружан", "П-24-64гб", [90, 85, 95])]
 
 for s in students:
@@ -14,3 +25,4 @@ for s in students:
     print("Топ:", s.group)
     print("Бағалары:", s.grades)
     print("Орташа балл:", s.average())
+    print("Үлгерім деңгейі:", s.rating())

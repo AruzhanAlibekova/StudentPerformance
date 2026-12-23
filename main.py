@@ -13,7 +13,11 @@ class Student:
             return "Баға жоқ"
         avg = self.average()
 
-students = [Student("Аружан", "П-24-64гб", [90, 85, 95])]
+students = [
+    Student("Аружан", "П-24-64гб", [90, 85, 95]),
+    Student("Дана", "П-24-64гб", [70, 75, 82]),
+    Student("Мадина", "П-24-64гб", []),
+]
 
 for s in students:
     print("Студент:", s.name)
@@ -21,3 +25,4 @@ for s in students:
     print("Бағалары:", s.grades)
     print("Орташа балл:", s.average())
     print("Үлгерім деңгейі:", s.rating())
+    print()

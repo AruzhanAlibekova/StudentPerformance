@@ -4,19 +4,14 @@ class Student:
         self.group = group
         self.grades = grades
 
-    def average(self):
-                return round(sum(self.grades) / len(self.grades), 1)
+        if not self.grades:
+            return 0
+        return round(sum(self.grades) / len(self.grades), 1) 
 
     def rating(self):
+        if not self.grades:
+            return "Баға жоқ"
         avg = self.average()
-        if avg >= 90:
-            return "Өте жақсы"
-        elif avg >= 70:
-            return "Жақсы"
-        elif avg >= 50:
-            return "Қанағаттанарлық"
-        else:
-            return "Қанағаттанарлықсыз"
 
 students = [Student("Аружан", "П-24-64гб", [90, 85, 95])]
 
